@@ -31,3 +31,4 @@ patches:
       - {op: replace, path: /spec/capiCluster/topology/workers/machineDeployments/0/variables/overrides/0/value/nutanix/machineDetails/subnets/0/name, value: secondary}
       - {op: add, path: /spec/capiCluster/topology/variables/0/value/globalImageRegistryMirror, value: {credentials: {secretRef: {name: rocky-registry-credentials}}, url: "https://rocky-10-podman.buildit.services:8443/nkp"}}
       - {op: add, path: /spec/capiCluster/topology/variables/0/value/imageRegistries, value: [{credentials: {secretRef: {name: rocky-registry-credentials}}, url: "https://rocky-10-podman.buildit.services:8443"}]}
+      - {op: add, path: /spec/capiCluster/topology/variables/0/value/imageRegistries/-, value: {credentials: {secretRef: {name: nkp-wlc-b-dockerhub-nutanix-credentials}}, url: "https://registry-1.docker.io/nutanix"}}
