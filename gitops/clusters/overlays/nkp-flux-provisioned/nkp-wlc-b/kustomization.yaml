@@ -13,6 +13,9 @@ patches:
       - {op: replace, path: /metadata/namespace, value: nkp-flux-provisioned-phvwv-jjxpb}
       - {op: replace, path: /metadata/labels/konvoy.d2iq.io~1cluster-name, value: nkp-wlc-b}
       - {op: replace, path: /spec/version, value: v2.19.1}
+      - {op: add, path: /spec/capiClusterRef, value: {name: nkp-wlc-b, namespace: nkp-flux-provisioned-phvwv-jjxpb}}
+      - {op: add, path: /spec/kommanderClusterRef, value: {name: nkp-wlc-b, namespace: nkp-flux-provisioned-phvwv-jjxpb}}
+      - {op: add, path: /spec/kommanderCluster, value: {spec: {clusterRef: {capiCluster: {name: nkp-wlc-b, namespace: nkp-flux-provisioned-phvwv-jjxpb}}, kubeconfigRef: {name: nkp-wlc-b-kubeconfig}, namespaceRef: {name: nkp-flux-provisioned-phvwv-jjxpb}, ociRegistry: {mirrorURL: "https://rocky-10-podman.buildit.services:8443/nkp", secretRef: {name: nkp-wlc-b-oci-creds}}, platform: {version: v2.19.1}}}}
       - {op: replace, path: /spec/capiCluster/topology/classRef/name, value: nkp-nutanix-v2.19.1}
       - {op: replace, path: /spec/capiCluster/topology/version, value: v1.36.2}
       - {op: replace, path: /spec/capiCluster/topology/variables/0/value/controlPlane/nutanix/machineDetails/image/name, value: nkp-ubuntu-24.04-release-cis-1.36.2-20261026153223.qcow2}
