@@ -12,6 +12,11 @@ patches:
       - {op: replace, path: /metadata/name, value: nkp-wlc-b}
       - {op: replace, path: /metadata/namespace, value: nkp-flux-provisioned-phvwv-jjxpb}
       - {op: replace, path: /metadata/labels/konvoy.d2iq.io~1cluster-name, value: nkp-wlc-b}
+      - {op: replace, path: /spec/version, value: v2.19.1}
+      - {op: replace, path: /spec/capiCluster/topology/classRef/name, value: nkp-nutanix-v2.19.1}
+      - {op: replace, path: /spec/capiCluster/topology/version, value: v1.36.2}
+      - {op: replace, path: /spec/capiCluster/topology/variables/0/value/controlPlane/nutanix/machineDetails/image/name, value: nkp-ubuntu-24.04-release-cis-1.36.2-20261026153223.qcow2}
+      - {op: replace, path: /spec/capiCluster/topology/workers/machineDeployments/0/variables/overrides/0/value/nutanix/machineDetails/image/name, value: nkp-ubuntu-24.04-release-cis-1.36.2-20261026153223.qcow2}
       - {op: replace, path: /spec/capiCluster/topology/variables/0/value/addons/ccm/credentials/secretRef/name, value: nkp-wlc-b-pc-credentials}
       - {op: replace, path: /spec/capiCluster/topology/variables/0/value/addons/csi/providers/nutanix/credentials/secretRef/name, value: nkp-wlc-b-pc-credentials-for-csi}
       - {op: replace, path: /spec/capiCluster/topology/variables/0/value/addons/csi/providers/nutanix/storageClassConfigs/volume/parameters/description, value: CSI StorageClass nutanix-volume for nkp-wlc-b}
